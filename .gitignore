@@ -1,0 +1,14 @@
+# SSH keys
+keys/
+
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
+
+# Ansible & OS
+*.retry
+__pycache__/
+.DS_Store

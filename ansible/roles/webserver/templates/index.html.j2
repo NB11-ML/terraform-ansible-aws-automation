@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>{{ site_title }}</title>
+</head>
+<body>
+  <h1>{{ site_title }}</h1>
+  <ul>
+    <li><strong>Hostname:</strong> {{ ansible_hostname }}</li>
+    <li><strong>Private IP:</strong> {{ ansible_default_ipv4.address }}</li>
+    <li><strong>AWS Role Tag:</strong> {{ ec2_tags.Role | default('unknown') }}</li>
+    <li><strong>AWS Environment Tag:</strong> {{ ec2_tags.Environment | default('unknown') }}</li>
+  </ul>
+</body>
+</html>
